@@ -18,11 +18,11 @@ Overall, 57% of coupons were accepted. I looked closely at two coupon groups.
 **Coffee house coupons (50% accepted)**
 - Regular coffee house visitors accepted 66% of the time, compared with 35% for everyone else; people who never go accepted only 19%.
 - Coupons delivered at 10AM were accepted 64% of the time, compared with 41% at 6PM.
-- A one-day coupon (59%) beat a 2-hour coupon (43%), and having friends or a partner in the car raised acceptance.
+- A one-day coupon (58%) beat a 2-hour coupon (43%), and having friends or a partner in the car raised acceptance (57-60% vs. 44% alone).
 
 **Recommendations:** target coupons at customers who already visit that kind of business, send coffee coupons in the morning, use longer expiration windows, and test these changes with an A/B experiment.
 
-These are survey answers, so the results show association, not cause.
+These are stated answers in survey scenarios, so the results show association, not cause. Some cutoffs (for example "more than once a month" or "under 30") can only be approximated from the grouped survey categories, and the survey may contain repeated answers from the same people, so the p-values are a rough guide.
 
 ## Missing data
 The `car` column was dropped because 99% of its values are missing. The five frequency columns (`Bar`, `CoffeeHouse`, `CarryAway`, `RestaurantLessThan20`, `Restaurant20To50`) each miss 1-2% of rows, so those rows are kept and only left out of analyses that use the missing column.
